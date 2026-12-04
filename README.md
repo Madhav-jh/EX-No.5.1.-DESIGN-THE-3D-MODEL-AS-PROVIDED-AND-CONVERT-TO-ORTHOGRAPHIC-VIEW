@@ -99,9 +99,9 @@ To create orthographic view of given 3D model
 38. Save the final engineering drawing.
 
 ## OUTPUT:
-<img width="886" height="602" alt="Screenshot 2026-12-04 184929" src="https://github.com/user-attachments/assets/7f30954f-ac82-46ba-a229-06350fc87a92" />
-<img width="613" height="586" alt="Screenshot 2026-12-04 184917" src="https://github.com/user-attachments/assets/d38c536d-dda7-4483-88cc-78aaad174b4d" />
 
+<img width="613" height="586" alt="Screenshot 2026-12-04 184917" src="https://github.com/user-attachments/assets/d38c536d-dda7-4483-88cc-78aaad174b4d" />
+<img width="886" height="602" alt="Screenshot 2026-12-04 184929" src="https://github.com/user-attachments/assets/7f30954f-ac82-46ba-a229-06350fc87a92" />
 ## RESULT:
 Thus, the given 3D model is converted into orthographic view.
 
